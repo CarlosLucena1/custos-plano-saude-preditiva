@@ -1,6 +1,5 @@
 # custos-plano-saude-preditiva
 Análise exploratória de dados sobre custos de plano de saúde (Preditiva.ai)
-# custos-plano-saude-preditiva
 
 ## Base de dados e metodologia
 * **Total de registos:** 1.338 observações.
