@@ -2,8 +2,6 @@
 Análise exploratória de dados sobre custos de plano de saúde (Preditiva.ai)
 # custos-plano-saude-preditiva
 
-Análise exploratória de dados (AED) sobre custos de plano de saúde, desenvolvida como exercício prático da **Preditiva.ai**.
-
 ## Base de dados e metodologia
 * **Total de registos:** 1.338 observações.
 * **Variáveis qualitativas analisadas nesta etapa:** género, tabagismo (`fumante`) e região.
